@@ -1,0 +1,23 @@
+18 份 Notebook / 379 個程式格：JSON 與 IPython 語法檢查通過。
+PASS 82 local Markdown/Notebook links; 58 external linked URLs (availability separate)
+ch01: 9 cells, exceptions []
+ch02: 3 cells, exceptions []
+ch03: 19 cells, exceptions []
+ch04: 28 cells, exceptions [[13, 'KeyError']]
+ch05: 45 cells, exceptions [[27, 'KeyError'], [40, 'TypeError'], [44, 'AttributeError'], [45, 'AttributeError'], [47, 'AttributeError']]
+ch06: 37 cells, exceptions [[29, 'ValueError']]
+All ch01–06 basic tests passed; only documented teaching exceptions occurred.
+PASS 33 bootstrap runs (ch07–17, 3 working directories); all six requirements files exist
+PASS ch07/ch13 samples copied; prior student file preserved
+PASS ch07 all 26 code cells; intentional module-4 child-process error is expected
+PASS ch08 all 25 code cells; intentional module-4 child-process error is expected
+PASS ch08 project files & module imports; intentional module-4 NameError; material hashes unchanged
+PASS ch09 Excel, ch11 CSV, ch14 pure-Python FAQ fallback
+PASS ch00 text/plot/table smoke test (partial; no complete Python 3.11 environment)
+PASS missing workspace provides clear error
+All layout tests passed.
+PASS Sync fork simulation then local update; ignored and tracked modified student work unchanged
+PASS no-overwrite-ignore refuses upstream collision with ignored exercise
+PASS diverged local branch refuses automatic merge
+All manual sync tests passed.
+PASS devcontainer JSON, VS Code JSON, setup shell syntax

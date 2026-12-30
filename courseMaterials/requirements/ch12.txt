@@ -1,0 +1,4 @@
+gTTS
+edge-tts
+SpeechRecognition
+deep-translator

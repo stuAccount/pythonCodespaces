@@ -1,0 +1,4 @@
+bing-image-downloader==1.0.4
+google-search-results
+ddgs
+pytubefix
