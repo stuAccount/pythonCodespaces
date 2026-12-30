@@ -1,0 +1,22 @@
+{
+  "files.exclude": {
+    ".devcontainer": true,
+    ".vscode": true,
+    ".github": true,
+    ".venv": true,
+    ".gitignore": true,
+    "scripts": true,
+    "requirements.txt": true,
+    "migrationReport.md": true,
+    "teacherUpdateGuide.md": true,
+    "externalLinkAudit.csv": true,
+    "courseMaterials/courseSupport.py": true,
+    "courseMaterials/courseData": true,
+    "courseMaterials/projectHello": true,
+    "courseMaterials/requirements": true,
+    "courseMaterials/legacyImageAI.md": true,
+    "teacherMaterials": true,
+    ".courseSync": true
+  },
+  "git.autoRepositoryDetection": false
+}

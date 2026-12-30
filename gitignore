@@ -1,0 +1,35 @@
+# 虛擬環境、暫存
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# 個別課堂資料、輸出、模型、含個資的影像音訊，預設不提交
+work/
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+*.marshal*
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.tflite
+*.task
+*.onnx
+*.dat
+# 系統檔
+.DS_Store
+Thumbs.db
+
+# 舊版同步資料夾：既有環境的備份保留本機，不會被提交
+/teacherMaterials/
+/teacherMaterialsBackup-*/
+/.courseSync/
+
+# 個人作業預設留在 Codespaces，透過 Google Classroom 繳交
+/exercises/*
+!/exercises/README.md
